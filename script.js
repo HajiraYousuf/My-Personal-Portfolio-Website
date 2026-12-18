@@ -15,7 +15,7 @@ function setTheme(theme) {
 }
 
 const savedTheme = localStorage.getItem("portfolio-theme");
-setTheme(savedTheme === "dark" ? "dark" : "light");
+setTheme(savedTheme || "dark");
 
 themeToggle?.addEventListener("click", () => {
   const isDark = document.body.classList.contains("dark");
